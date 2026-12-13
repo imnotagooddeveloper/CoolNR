@@ -59,10 +59,10 @@ Settings saved `settings.txt` as JSON (Who is Json).
 
 ```bash
 # Only test.
-python3 31.py --test
+python3 file.py --test
 
 # Real Cool mode
-python3 31.py --model a.pth
+python3 file.py --model a.pth
 ```
 AI and LLM models read:
 
